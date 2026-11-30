@@ -258938,5 +258938,55 @@
     "source": "https://www.thehindu.com/opinion/?service=rss",
     "thumbnail": "https://th-i.thgim.com/public/opinion/op-ed/kgtdl2/article71214526.ece/alternates/LANDSCAPE_1200/iStock-700981448.jpg",
     "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.thehindu.com/news/international/north-koreas-kim-jong-un-to-visit-china-at-the-invitation-of-president-xi-jinping/article71759599.ece",
+    "title": "North Korea’s Kim Jong Un to visit China at the invitation of President Xi Jinping",
+    "link": "https://www.thehindu.com/news/international/north-koreas-kim-jong-un-to-visit-china-at-the-invitation-of-president-xi-jinping/article71759599.ece",
+    "description": "",
+    "published": "Mon, 30 Nov 2026 02:37:39 +0000",
+    "source": "https://evilgodfahim.github.io/intop/filtered.xml"
+  },
+  {
+    "id": "https://tass.com/politics/2226753",
+    "title": "Europe plans armed conflict with Russia within next three to five years — Lavrov",
+    "link": "https://tass.com/politics/2226753",
+    "description": "",
+    "published": "Mon, 30 Nov 2026 00:04:01 +0000",
+    "source": "https://evilgodfahim.github.io/intop/filtered.xml"
+  },
+  {
+    "id": "https://www.scmp.com/news/china/diplomacy/article/3376170/john-mearsheimer-jeffrey-sachs-and-zheng-yongnian-xi-trump-putin-meeting",
+    "title": "John Mearsheimer, Jeffrey Sachs and Zheng Yongnian on the Xi-Trump-Putin meeting",
+    "link": "https://www.scmp.com/news/china/diplomacy/article/3376170/john-mearsheimer-jeffrey-sachs-and-zheng-yongnian-xi-trump-putin-meeting",
+    "description": "",
+    "published": "Sun, 29 Nov 2026 22:00:14 +0000",
+    "source": "https://evilgodfahim.github.io/intop/filtered.xml"
+  },
+  {
+    "id": "https://www.al-monitor.com/originals/2026/11/israel-approves-limited-international-stabilization-force-mission-enter-gaza",
+    "title": "Israel approves limited International Stabilization Force mission to enter Gaza",
+    "link": "https://archive.is/o/11Q8k/https://www.al-monitor.com/originals/2026/11/israel-approves-limited-international-stabilization-force-mission-enter-gaza",
+    "description": "<p> (Fixes syntax)</p><p>Nov 29 (Reuters) - Israel's caretaker government on Sunday approved the initial deployment of a multinational force to Gaza, but under a narrower mandate than the one set out in a United Nations Security Council resolution a year ago authorising its creation.</p><p>The approval, announced by Israel's Foreign Ministry in a press statement, comes amid mounting pressure from Donald Trump's Board of Peace on Israel to allow some progress on the president's plan to end the war, announced more than a year ago.</p>",
+    "published": "Mon, 30 Nov 2026 02:46:28 +0000",
+    "source": "https://evilgodfahim.github.io/alm/combined.xml"
+  },
+  {
+    "id": "https://www.al-monitor.com/originals/2026/11/international-criminal-court-meets-under-cloud-us-sanctions",
+    "title": "International Criminal Court meets under cloud of US sanctions",
+    "link": "https://archive.is/o/11Q8k/https://www.al-monitor.com/originals/2026/11/international-criminal-court-meets-under-cloud-us-sanctions",
+    "description": "<p>By Stephanie van den Berg</p><p>THE HAGUE, Nov 30 (Reuters) - The International Criminal Court's 125 member states will discuss this week how to delay or mitigate plannedUS sanctionsthat could cripple the work of the tribunal tasked with prosecuting war crimes and genocide.</p><p>The sanctions, due to take effect next April 7,overshadowthe annual meeting of the ICC's member states, which usually deals with procedural matters.</p>",
+    "published": "Mon, 30 Nov 2026 01:46:24 +0000",
+    "source": "https://evilgodfahim.github.io/alm/combined.xml"
+  },
+  {
+    "id": "tag:theconversation.com,2011:article/296289",
+    "title": "Former Philippine President Rodrigo Duterte goes on trial at the ICC – this is why the case is so important",
+    "link": "https://theconversation.com/former-philippine-president-rodrigo-duterte-goes-on-trial-at-the-icc-this-is-why-the-case-is-so-important-296289",
+    "description": "At a time when international justice is under attack, the case is an important test of the court’s relevance.",
+    "published": "Mon, 30 Nov 2026 02:42:17 +0000",
+    "source": "https://theconversation.com/global/home-page.atom",
+    "thumbnail": "https://counter.theconversation.com/content/296289/count.gif",
+    "thumbnail_type": "image/gif"
   }
 ]
