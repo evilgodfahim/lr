@@ -2,8 +2,8 @@
   "per_feed": {
     "https://asiatimes.com/feed/": {
       "fetched": 20,
-      "passed_age": 3,
-      "capped": 3
+      "passed_age": 2,
+      "capped": 2
     },
     "https://politepaul.com/fd/TefnRxuxFzO0.xml": {
       "fetched": 0,
@@ -17,8 +17,8 @@
     },
     "https://evilgodfahim.github.io/intop/filtered.xml": {
       "fetched": 1000,
-      "passed_age": 14,
-      "capped": 14
+      "passed_age": 10,
+      "capped": 10
     },
     "https://politepaul.com/fd/M8QukWfUPWR4.xml": {
       "fetched": 0,
@@ -52,8 +52,8 @@
     },
     "https://www.defenseone.com/rss/all/": {
       "fetched": 22,
-      "passed_age": 2,
-      "capped": 2
+      "passed_age": 1,
+      "capped": 1
     },
     "https://politepaul.com/fd/9RMAFvRRGLst.xml": {
       "fetched": 0,
@@ -107,8 +107,8 @@
     },
     "https://evilgodfahim.github.io/alm/combined.xml": {
       "fetched": 20,
-      "passed_age": 12,
-      "capped": 12
+      "passed_age": 11,
+      "capped": 11
     },
     "https://evilgodfahim.github.io/start/combined.xml": {
       "fetched": 0,
@@ -152,8 +152,8 @@
     },
     "https://www.thehindu.com/opinion/editorial/?service=rss": {
       "fetched": 120,
-      "passed_age": 1,
-      "capped": 1
+      "passed_age": 0,
+      "capped": 0
     },
     "https://politepaul.com/fd/aCEp2lWYu3Jn.xml": {
       "fetched": 0,
@@ -162,13 +162,13 @@
     },
     "https://evilgodfahim.github.io/fto/combined.xml": {
       "fetched": 25,
-      "passed_age": 12,
-      "capped": 12
+      "passed_age": 1,
+      "capped": 1
     },
     "https://evilgodfahim.github.io/nytop/combined.xml": {
       "fetched": 69,
-      "passed_age": 16,
-      "capped": 16
+      "passed_age": 17,
+      "capped": 17
     },
     "https://theconversation.com/global/home-page.atom": {
       "fetched": 25,
@@ -187,8 +187,8 @@
     },
     "https://eurasiantimes.com/feed/": {
       "fetched": 25,
-      "passed_age": 5,
-      "capped": 5
+      "passed_age": 4,
+      "capped": 4
     },
     "http://www.irinnews.org/rss/conflict.xml": {
       "fetched": 10,
@@ -212,8 +212,8 @@
     },
     "https://medium.com/feed/tag/foreign-policy": {
       "fetched": 10,
-      "passed_age": 7,
-      "capped": 7
+      "passed_age": 10,
+      "capped": 10
     },
     "https://www.hrw.org/taxonomy/term/9653/feed": {
       "fetched": 0,
@@ -256,7 +256,7 @@
       "capped": 0
     },
     "https://gulfif.org/feed/": {
-      "fetched": 0,
+      "fetched": 10,
       "passed_age": 0,
       "capped": 0
     },
@@ -382,8 +382,8 @@
     },
     "https://www.theguardian.com/us/commentisfree/rss": {
       "fetched": 36,
-      "passed_age": 5,
-      "capped": 5
+      "passed_age": 4,
+      "capped": 4
     },
     "https://blogs.timesofindia.indiatimes.com/feed/defaultrss": {
       "fetched": 20,
@@ -407,11 +407,11 @@
     },
     "https://www.thehindu.com/opinion/?service=rss": {
       "fetched": 60,
-      "passed_age": 11,
-      "capped": 11
+      "passed_age": 7,
+      "capped": 7
     },
     "https://www.hindustantimes.com/feeds/rss/opinion/rssfeed.xml": {
-      "fetched": 9,
+      "fetched": 8,
       "passed_age": 4,
       "capped": 4
     },
@@ -421,7 +421,7 @@
       "capped": 2
     },
     "https://evilgodfahim.github.io/org/daily_feed.xml": {
-      "fetched": 8,
+      "fetched": 1,
       "passed_age": 1,
       "capped": 1
     },
@@ -443,14 +443,14 @@
   },
   "per_method": {
     "KL": 0,
-    "DIRECT": 2335
+    "DIRECT": 2337
   },
-  "total_fetched": 2335,
-  "total_passed_age": 115,
-  "total_new": 11,
-  "total_signal": 4,
+  "total_fetched": 2337,
+  "total_passed_age": 89,
+  "total_new": 15,
+  "total_signal": 3,
   "total_longread": 16,
-  "timestamp": "2026-12-20T02:20:04.628202",
-  "total_signal_deduped": 3,
+  "timestamp": "2026-12-20T08:21:43.412608",
+  "total_signal_deduped": 2,
   "total_longread_deduped": 16
 }
