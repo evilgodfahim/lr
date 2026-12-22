@@ -2,8 +2,8 @@
   "per_feed": {
     "https://asiatimes.com/feed/": {
       "fetched": 20,
-      "passed_age": 8,
-      "capped": 8
+      "passed_age": 15,
+      "capped": 15
     },
     "https://politepaul.com/fd/TefnRxuxFzO0.xml": {
       "fetched": 0,
@@ -17,8 +17,8 @@
     },
     "https://evilgodfahim.github.io/intop/filtered.xml": {
       "fetched": 1000,
-      "passed_age": 25,
-      "capped": 25
+      "passed_age": 29,
+      "capped": 29
     },
     "https://politepaul.com/fd/M8QukWfUPWR4.xml": {
       "fetched": 0,
@@ -42,8 +42,8 @@
     },
     "https://rusi.org/rss/latest-publications.xml": {
       "fetched": 20,
-      "passed_age": 0,
-      "capped": 0
+      "passed_age": 2,
+      "capped": 2
     },
     "https://www.spytalk.co/feed/": {
       "fetched": 20,
@@ -77,8 +77,8 @@
     },
     "https://responsiblestatecraft.org/feed/": {
       "fetched": 30,
-      "passed_age": 4,
-      "capped": 4
+      "passed_age": 1,
+      "capped": 1
     },
     "https://politepaul.com/fd/ffERiOdKxWlq.xml": {
       "fetched": 0,
@@ -97,8 +97,8 @@
     },
     "https://meduza.io/rss/en/all": {
       "fetched": 30,
-      "passed_age": 15,
-      "capped": 15
+      "passed_age": 20,
+      "capped": 20
     },
     "https://politepaul.com/fd/JsMAwSx6Pkbr.xml": {
       "fetched": 0,
@@ -137,8 +137,8 @@
     },
     "https://original.antiwar.com/feed/": {
       "fetched": 10,
-      "passed_age": 0,
-      "capped": 0
+      "passed_age": 2,
+      "capped": 2
     },
     "https://www.atlanticcouncil.org/feed/": {
       "fetched": 100,
@@ -147,13 +147,13 @@
     },
     "https://warontherocks.com/feed/": {
       "fetched": 100,
-      "passed_age": 4,
-      "capped": 4
+      "passed_age": 2,
+      "capped": 2
     },
     "https://www.thehindu.com/opinion/editorial/?service=rss": {
       "fetched": 120,
-      "passed_age": 4,
-      "capped": 4
+      "passed_age": 2,
+      "capped": 2
     },
     "https://politepaul.com/fd/aCEp2lWYu3Jn.xml": {
       "fetched": 0,
@@ -167,8 +167,8 @@
     },
     "https://evilgodfahim.github.io/nytop/combined.xml": {
       "fetched": 69,
-      "passed_age": 14,
-      "capped": 14
+      "passed_age": 13,
+      "capped": 13
     },
     "https://theconversation.com/global/home-page.atom": {
       "fetched": 25,
@@ -187,8 +187,8 @@
     },
     "https://eurasiantimes.com/feed/": {
       "fetched": 25,
-      "passed_age": 3,
-      "capped": 3
+      "passed_age": 4,
+      "capped": 4
     },
     "http://www.irinnews.org/rss/conflict.xml": {
       "fetched": 10,
@@ -212,8 +212,8 @@
     },
     "https://medium.com/feed/tag/foreign-policy": {
       "fetched": 10,
-      "passed_age": 3,
-      "capped": 3
+      "passed_age": 4,
+      "capped": 4
     },
     "https://www.hrw.org/taxonomy/term/9653/feed": {
       "fetched": 0,
@@ -247,8 +247,8 @@
     },
     "https://www.thenewhumanitarian.org/rss/all.xml": {
       "fetched": 10,
-      "passed_age": 2,
-      "capped": 2
+      "passed_age": 3,
+      "capped": 3
     },
     "https://feeds.feedburner.com/LongWarJournalSiteWide": {
       "fetched": 30,
@@ -277,8 +277,8 @@
     },
     "https://eng.globalaffairs.ru/rss": {
       "fetched": 50,
-      "passed_age": 0,
-      "capped": 0
+      "passed_age": 1,
+      "capped": 1
     },
     "https://www.ft.com/geopolitics": {
       "fetched": 0,
@@ -292,8 +292,8 @@
     },
     "https://knowledge.skema.edu/tag/geopolitics/feed/": {
       "fetched": 8,
-      "passed_age": 0,
-      "capped": 0
+      "passed_age": 1,
+      "capped": 1
     },
     "https://lansinginstitute.org/category/geopolitics/feed/": {
       "fetched": 10,
@@ -407,13 +407,13 @@
     },
     "https://www.thehindu.com/opinion/?service=rss": {
       "fetched": 60,
-      "passed_age": 14,
-      "capped": 14
+      "passed_age": 8,
+      "capped": 8
     },
     "https://www.hindustantimes.com/feeds/rss/opinion/rssfeed.xml": {
       "fetched": 8,
-      "passed_age": 4,
-      "capped": 4
+      "passed_age": 3,
+      "capped": 3
     },
     "https://feeds.feedburner.com/Consortiumnewscom": {
       "fetched": 10,
@@ -421,9 +421,9 @@
       "capped": 3
     },
     "https://evilgodfahim.github.io/org/daily_feed.xml": {
-      "fetched": 1,
-      "passed_age": 0,
-      "capped": 0
+      "fetched": 12,
+      "passed_age": 9,
+      "capped": 9
     },
     "https://www.eiu.com/n/feed/": {
       "fetched": 10,
@@ -443,14 +443,14 @@
   },
   "per_method": {
     "KL": 0,
-    "DIRECT": 2338
+    "DIRECT": 2349
   },
-  "total_fetched": 2338,
-  "total_passed_age": 205,
-  "total_new": 49,
-  "total_signal": 26,
+  "total_fetched": 2349,
+  "total_passed_age": 226,
+  "total_new": 73,
+  "total_signal": 40,
   "total_longread": 16,
-  "timestamp": "2026-12-22T03:43:46.275888",
-  "total_signal_deduped": 26,
+  "timestamp": "2026-12-22T10:55:27.826217",
+  "total_signal_deduped": 30,
   "total_longread_deduped": 16
 }
