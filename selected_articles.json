@@ -271574,5 +271574,55 @@
     "source": "https://medium.com/feed/tag/foreign-policy",
     "thumbnail": "https://cdn-images-1.medium.com/max/1080/1*-kS2PM-fW-xtzxtvpipkIQ.jpeg",
     "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef?syn-25a6b1a6=1",
+    "title": "Is this the end for Nvidia in China?",
+    "link": "https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef?syn-25a6b1a6=1",
+    "description": "",
+    "published": "Thu, 24 Dec 2026 01:04:15 +0000",
+    "source": "https://evilgodfahim.github.io/intop/filtered.xml"
+  },
+  {
+    "id": "https://indianexpress.com/?post_type=article&p=11018322",
+    "title": "A new opening between Pakistan and Russia confronts old constraints",
+    "link": "https://indianexpress.com/article/opinion/columns/pakistan-russia-putin-sharif-nawaz-shehbaz-11018322/",
+    "description": "",
+    "published": "Wed, 23 Dec 2026 12:58:33 +0000",
+    "source": "https://indianexpress.com/section/opinion/feed/",
+    "thumbnail": "https://images.indianexpress.com/2026/12/maxresdefault-1.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://news.un.org/feed/view/en/story/2026/12/1169062",
+    "title": "Iran: Repression intensifies a year after protest crackdown",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169062",
+    "description": "Nearly a year after Iran’s brutal crackdown on nationwide protests over economic hardship, a UN&nbsp;Independent International Fact-Finding Mission warned on Wednesday that the violent repression has continued and intensified.",
+    "published": "Wed, 23 Dec 2026 12:00:00 +0000",
+    "source": "https://evilgodfahim.github.io/org/daily_feed.xml"
+  },
+  {
+    "id": "https://news.un.org/feed/view/en/story/2026/12/1169061",
+    "title": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169061",
+    "description": "Fighting in Sudan’s Darfur, Kordofan and Blue Nile states continues to drive people away and cut entire communities off from all humanitarian aid, UN agencies said on Wednesday.",
+    "published": "Wed, 23 Dec 2026 12:00:00 +0000",
+    "source": "https://evilgodfahim.github.io/org/daily_feed.xml"
+  },
+  {
+    "id": "https://news.un.org/feed/view/en/story/2026/12/1169064",
+    "title": "UN chief: ‘Choose peace’ as millions face war this holiday season",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169064",
+    "description": "“Peace is not a seasonal gesture,” Secretary-General António Guterres told reporters at UN Headquarters in New York on Wednesday, calling for an end to war as millions of people are living through conflict while others prepare to celebrate Christmas and the new year.",
+    "published": "Wed, 23 Dec 2026 12:00:00 +0000",
+    "source": "https://evilgodfahim.github.io/org/daily_feed.xml"
+  },
+  {
+    "id": "https://news.un.org/feed/view/en/story/2026/12/1169066",
+    "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169066",
+    "description": "At least 20 civilians were reportedly killed and more than 70 injured across Ukraine over the past day, as large-scale attacks hit the cities of Kyiv and Zaporizhzhia and hostilities continued in front-line areas, the UN aid coordination office (OCHA) said on Wednesday.",
+    "published": "Wed, 23 Dec 2026 12:00:00 +0000",
+    "source": "https://evilgodfahim.github.io/org/daily_feed.xml"
   }
 ]
